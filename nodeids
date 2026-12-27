@@ -1,0 +1,5 @@
+[
+  "tests/test_ai_tutor.py::test_beginner_ai_tutor_and_followups",
+  "tests/test_api.py::test_full_backend_flow",
+  "tests/test_autonomous_bot.py::test_autonomous_bot_lifecycle_and_safety"
+]
